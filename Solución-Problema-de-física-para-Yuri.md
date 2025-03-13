@@ -3,6 +3,27 @@
 ## Enunciado del problema
 Un ladrón roba una bicicleta y huye con ella a 20 km/h. Un ciclista que lo ve, sale detrás del ladrón tres minutos más tarde a 22 km/h. ¿Al cabo de cuánto tiempo lo alcanzará?
 
+## Ecuaciones usadas
+
+1. **Movimiento rectilíneo uniforme (MRU)**:
+   $x = x_0 + v \cdot t$
+   - Donde $x$ es posición final, $x_0$ es posición inicial, $v$ es velocidad constante y $t$ es tiempo
+
+2. **Posición del ladrón en función del tiempo**:
+   $x_L(t) = v_L \cdot t$
+   - Donde $v_L$ es la velocidad del ladrón
+
+3. **Posición del ciclista en función del tiempo**:
+   $x_C(t) = v_C \cdot (t - t_0)$
+   - Donde $v_C$ es la velocidad del ciclista y $t_0$ es el tiempo de retraso inicial
+
+4. **Condición de alcance**:
+   $x_L(t) = x_C(t)$
+
+5. **Ley de conversión entre unidades de tiempo**:
+   $1 \text{ hora} = 60 \text{ minutos}$
+
+
 ## Planteamiento
 Necesitamos determinar cuándo el ciclista alcanzará al ladrón, considerando que:
 - El ladrón viaja a una velocidad constante: $v_L = 20$ km/h
