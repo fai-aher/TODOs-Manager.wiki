@@ -20,11 +20,15 @@ Necesitamos determinar cuándo el ciclista alcanzará al ladrón, considerando q
 Cuando el ciclista alcance al ladrón, habrán recorrido la misma distancia, considerando la ventaja inicial del ladrón:
 
 La distancia recorrida por el **ladrón** será:
+
 $d_L = v_L \cdot (t + 0.05)$
+
 $d_L = 20 \cdot (t + 0.05)$
 
 La distancia recorrida por el **ciclista** será:
+
 $d_C = v_C \cdot t$
+
 $d_C = 22 \cdot t$
 
 ### Paso 3: Igualar las distancias
@@ -32,13 +36,19 @@ En el momento del alcance, las distancias serán iguales:
 $d_L = d_C$
 
 Sustituyendo las ecuaciones:
+
 $20 \cdot (t + 0.05) = 22 \cdot t$
 
 ### Paso 4: Resolver la ecuación
+
 $20t + 20 \cdot 0.05 = 22t$
+
 $20t + 1 = 22t$
+
 $1 = 22t - 20t$
+
 $1 = 2t$
+
 $t = 0.5$ horas
 
 ### Paso 5: Convertir a minutos
